@@ -1,0 +1,29 @@
+[taps-validate] task=E:\Taskbeacon\T000116-random-number-generation-task contracts=v0.2.0
++ [PASS] taskbeacon
++ [PASS] required_files
++ [PASS] gitignore
+! [WARN] config_base
+  - WARN: Missing recommended nested key: task.trial_per_block
+  - WARN: Missing recommended value: task.trial_per_block
+  suggestion: Improve config/config.yaml to include recommended QA/sim metadata for better auditability.
+! [WARN] config_qa
+  - WARN: smoke profile uses many blocks: task.total_blocks=3 (recommended <= 2)
+  suggestion: Improve config/config_qa.yaml to include recommended QA/sim metadata for better auditability.
+! [WARN] config_scripted_sim
+  - WARN: smoke profile uses many blocks: task.total_blocks=3 (recommended <= 2)
+  suggestion: Improve config/config_scripted_sim.yaml to include recommended QA/sim metadata for better auditability.
+! [WARN] config_sampler_sim
+  - WARN: smoke profile uses many blocks: task.total_blocks=3 (recommended <= 2)
+  suggestion: Improve config/config_sampler_sim.yaml to include recommended QA/sim metadata for better auditability.
++ [PASS] responder_plugin
++ [PASS] runtime_main
+! [WARN] responder_context
+  - WARN: No recommended phase tokens found (any): ['choice', 'cue', 'decision', 'feedback', 'fixation', 'iti', 'reach', 'response', 'target']; got ['generation']
+  suggestion: Include condition/block/task_factors context for richer simulation and audits.
++ [PASS] readme_meta
++ [PASS] changelog
++ [PASS] reference_artifacts
+! [WARN] artifacts
+  - WARN: outputs/sim not found; sim artifact checks skipped.
+  suggestion: Run representative QA/sim sessions so artifact conventions are exercised.
+[taps-validate] summary: PASS=8 WARN=6 FAIL=0

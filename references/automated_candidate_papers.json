@@ -1,0 +1,236 @@
+[
+  {
+    "id": "W2012527012",
+    "title": "Differential effects of cognitive inhibition and intelligence on creativity",
+    "authors": [
+      "Mathias Benedek",
+      "Fabiola Franz",
+      "Moritz Heene",
+      "Aljoscha C. Neubauer"
+    ],
+    "year": 2012,
+    "journal": "Personality and Individual Differences",
+    "doi_or_url": "https://doi.org/10.1016/j.paid.2012.04.014",
+    "citation_count": 380,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2322996174",
+    "title": "Deliberate Play and Preparation Jointly Benefit Motor and Cognitive Development: Mediated and Moderated Effects",
+    "authors": [
+      "Caterina Pesce",
+      "Ilaria Masci",
+      "Rosalba Marchetti",
+      "Spyridoula Vazou",
+      "Arja S\u00e4\u00e4kslahti",
+      "Phillip D. Tomporowski"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2016.00349",
+    "citation_count": 222,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2081576832",
+    "title": "Timing and executive function: Bidirectional interference between concurrent temporal production and randomization tasks",
+    "authors": [
+      "Scott W. Brown"
+    ],
+    "year": 2006,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03195911",
+    "citation_count": 130,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2013400137",
+    "title": "Implementation intentions facilitate prospective memory under high attention demands",
+    "authors": [
+      "Mark A. McDaniel",
+      "Daniel C. Howard",
+      "Karin M. Butler"
+    ],
+    "year": 2008,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/mc.36.4.716",
+    "citation_count": 123,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2007151957",
+    "title": "Multiple roads lead to Rome: combined high-intensity aerobic and strength training vs. gross motor activities leads to equivalent improvement in executive functions in a cohort of healthy older adults",
+    "authors": [
+      "Nicolas Berryman",
+      "Louis Bherer",
+      "Sylvie Nadeau",
+      "S\u00e9l\u00e9na Lauzi\u00e8re",
+      "Lora Lehr",
+      "Florian Bobeuf",
+      "Maxime Lussier",
+      "Marie Jeanne Kergoat",
+      "Thien Tuong Minh Vu",
+      "Laurent Bosquet"
+    ],
+    "year": 2014,
+    "journal": "AGE",
+    "doi_or_url": "https://doi.org/10.1007/s11357-014-9710-8",
+    "citation_count": 92,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2595074055",
+    "title": "Walking football as sustainable exercise for older adults \u2013 A pilot investigation",
+    "authors": [
+      "Peter Reddy",
+      "Irundika H.K. Dias",
+      "Carol Holland",
+      "Niyah Campbell",
+      "Iaysha Nagar",
+      "Luke Connolly",
+      "Peter Krustrup",
+      "Harry Hubball"
+    ],
+    "year": 2017,
+    "journal": "European Journal of Sport Science",
+    "doi_or_url": "https://doi.org/10.1080/17461391.2017.1298671",
+    "citation_count": 91,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1998668741",
+    "title": "The link between mental rotation ability and basic numerical representations",
+    "authors": [
+      "Jacqueline Thompson",
+      "Hans\u2010Christoph Nuerk",
+      "Korbinian Moeller",
+      "Roi Cohen Kadosh"
+    ],
+    "year": 2013,
+    "journal": "Acta Psychologica",
+    "doi_or_url": "https://doi.org/10.1016/j.actpsy.2013.05.009",
+    "citation_count": 88,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2045857372",
+    "title": "Pharmacogenetics of Modafinil After Sleep Loss: Catechol-O-Methyltransferase Genotype Modulates Waking Functions But Not Recovery Sleep",
+    "authors": [
+      "Sereina Bodenmann",
+      "Xu S",
+      "UFO Luhmann",
+      "Michael Arand",
+      "Wolfgang Berger",
+      "HH Jung",
+      "Hans\u2010Peter Landolt"
+    ],
+    "year": 2008,
+    "journal": "Clinical Pharmacology & Therapeutics",
+    "doi_or_url": "https://doi.org/10.1038/clpt.2008.222",
+    "citation_count": 87,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2132564697",
+    "title": "Neural correlates of intentional and stimulus-driven inhibition: a comparison",
+    "authors": [
+      "Margot A. Schel",
+      "Simone K\u00fchn",
+      "Marcel Bra\u00df",
+      "Patrick Haggard",
+      "K. Richard Ridderinkhof",
+      "Eveline A. Crone"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00027",
+    "citation_count": 80,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2117430650",
+    "title": "Improved cerebral oxygenation response and executive performance as a function of cardiorespiratory fitness in older women: a fNIRS study",
+    "authors": [
+      "C\u00e9dric T. Albinet",
+      "K\u00e9vin Mandrick",
+      "Pierre Louis Bernard",
+      "St\u00c3\u00a9phane Perrey",
+      "Hubert Blain"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Aging Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnagi.2014.00272",
+    "citation_count": 63,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

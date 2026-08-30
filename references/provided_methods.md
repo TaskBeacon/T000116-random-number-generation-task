@@ -1,0 +1,1 @@
+User protocol: fixed paced self-generated digits; approximate independent random draws with replacement, avoiding habitual counting. Required redundancy, adjacent counting, repetition gaps, transition distributions, missed beats; digit keys permitted.

@@ -1,0 +1,6 @@
+# Source-first search audit
+Baddeley 1966 publisher abstract read: self-generated letters/numbers, rate manipulation and redundancy. Full text not retrieved; exact original digit set, response modality and block counts not asserted. User supplied concrete paced-generation methods; this original visual/keyboard adaptation implements those methods.
+
+Supporting source selected manually by title and scientific relevance: Towse & Neil 1998 full publisher PDF https://link.springer.com/content/pdf/10.3758/BF03209475.pdf; author site https://www.lancaster.ac.uk/staff/towse/rgcpage.html . Algorithms read directly from original scoring paper, not other task code. Original inference of omission-aware adjacency is explicit. Citation counts unverified, 0 sentinels; source-first does not claim three ≥100-citation papers or high-impact threshold pass. No paywalled full text or licensed test materials copied.
+
+Automated select_papers.py additionally ran:10 candidates,4 selected,0 high-impact; its Mode-A threshold returned failure. All4 candidates were peripheral rather than the requested primary methods/scoring source and were rejected. This task uses authorized ModeB and manually verified TN1998 instead; no search-gate pass claimed. Raw search audit retained.

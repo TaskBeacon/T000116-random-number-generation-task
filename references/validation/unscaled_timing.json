@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "synthetic_data": true,
+  "beats": 16,
+  "mean_interval_s": 0.999907346155781,
+  "max_abs_cadence_error_s": 0.0010788000654429,
+  "max_abs_drift_s": 0.0008082001004368,
+  "clock": "psychopy_flip_monotonic",
+  "physical_calibration": false
+}
