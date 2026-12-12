@@ -4,6 +4,29 @@ from collections import Counter
 from math import log2
 
 
+def validate_protocol(raw, mode):
+    """Reject shortened profiles in human mode before participant registration."""
+    task = raw['task']
+    synthetic = mode in ('qa', 'sim')
+    if mode not in ('human', 'qa', 'sim') or set(raw).intersection({'qa','sim'}) != ({mode} if synthetic else set()):
+        raise ValueError('Wrong configuration for the selected run mode')
+    if not synthetic and ('responder' in raw or task.get('synthetic_fixture')):
+        raise ValueError('Human collection cannot use a test fixture')
+    counts = (task['practice_beats'], task['main_blocks'], task['main_beats'], task['total_trials'])
+    if counts != ((4,2,6,16) if synthetic else (10,2,100,210)) or task['total_blocks'] != 3:
+        raise ValueError('Unexpected practice or main beat counts')
+    if (task['conditions'] != ['paced_rng'] or task.get('condition_weights') is not None
+            or raw['timing']['beat_period'] != 1 or task['overall_seed'] != 116031
+            or task['seed_mode'] != 'same_across_sub' or task['continue_key'] != 'space'
+            or task['key_list'] != list('0123456789')):
+        raise ValueError('Unexpected beat sequence, keys or pacing')
+    for name,fill in [('filled','#242424'),('hollow','white')]:
+        cue=raw['stimuli'][name]
+        if (cue['type'],cue['radius'],cue['pos'],cue['lineWidth'],cue['lineColor'],cue['fillColor']) != (
+                'circle',36,[0,0],5,'#242424',fill):
+            raise ValueError('Unexpected metronome geometry or contrast')
+
+
 @dataclass(frozen=True)
 class BeatPlan:
     condition_id: str

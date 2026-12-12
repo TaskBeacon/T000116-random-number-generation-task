@@ -10,6 +10,26 @@ spec.loader.exec_module(u)
 
 
 class MetricsTests(unittest.TestCase):
+    def test_profile_isolation(self):
+        import yaml
+        for suffix,mode in [('', 'human'),('_qa','qa'),('_scripted_sim','sim'),('_sampler_sim','sim')]:
+            raw=yaml.safe_load((Path(__file__).resolve().parents[1]/'config'/f'config{suffix}.yaml').read_text('utf8'))
+            u.validate_protocol(raw, mode)
+            for other in {'human','qa','sim'}-{mode}:
+                with self.assertRaises(ValueError):
+                    u.validate_protocol(raw,other)
+            raw['stimuli']['hollow']['fillColor']='#242424'
+            with self.assertRaises(ValueError):
+                u.validate_protocol(raw,mode)
+
+    def test_zero_and_omitted_beats(self):
+        s=u.sequence_metrics([0,0,None,1,0])
+        self.assertEqual(s['digit_frequencies'][0],3)
+        self.assertEqual(s['immediate_repeat_count'],1)
+        self.assertEqual(s['eligible_paced_pairs'],2)
+        self.assertEqual(s['ascending_count'],0)
+        self.assertEqual(s['repetition_gap_beats'],[1,3])
+
     def test_counting_is_not_redundancy(self):
         s=u.sequence_metrics(list(range(10)))
         self.assertAlmostEqual(s['redundancy_pct'],0)

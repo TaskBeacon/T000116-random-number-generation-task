@@ -125,3 +125,9 @@ The user-provided protocol and Baddeley1966 motivate paced self-generation; the 
 Python cadence uses native high-resolution `generation_flip_time` (PsychoPy monotonic clock), not the coarse core.getAbsTime epoch field. `runtime_window_s` is the requested/scaled software duration, not a physical period measurement. Native epoch columns are retained for audit but are unsuitable for subsecond cadence.
 
 The flow diagram is schematic: circle size is enlarged for legibility and is not a calibrated spatial scale. Trigger code2 is reserved in config; lifecycle instruction pulse is not emitted in this version.
+
+
+## Acquisition and provenance
+
+Use the full 10 + 100 + 100 beat schedule for participants. Each beat carries `subject_id`, `run_mode`, `synthetic_fixture` and `schedule_seed`. The block seeds are 116031, 116032 and 116033. The cue plan is deterministic. These seeds never determine a participant response. Use only verified human sessions, exclude practice and inspect cadence and omission rates before analysis. A digit of zero is a valid response.
+QA and simulation use 4 practice beats followed by two blocks of 6 with timing scaling. The human entry point rejects these profiles before registration. The same module tests both short and full plans using `python -m pytest -q tests`.

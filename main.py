@@ -8,6 +8,8 @@ from psyflow import (BlockUnit,StimBank,StimUnit,SubInfo,TaskSettings,context_fr
     initialize_exp,initialize_triggers,load_config,parse_task_run_options,runtime_context)
 from src import run_trial,build_beats,SequenceRecord,sequence_metrics
 
+from src.utils import validate_protocol
+
 MODES=('human','qa','sim')
 DEFAULT_CONFIG_BY_MODE={'human':'config/config.yaml','qa':'config/config_qa.yaml','sim':'config/config_scripted_sim.yaml'}
 
@@ -15,11 +17,15 @@ DEFAULT_CONFIG_BY_MODE={'human':'config/config.yaml','qa':'config/config_qa.yaml
 def run(options):
     task_root=Path(__file__).resolve().parent
     cfg=load_config(str(options.config_path))
+    validate_protocol(cfg['raw'],options.mode)
     ctx=context_from_config(task_dir=task_root,config=cfg,mode=options.mode) if options.mode in ('qa','sim') else None
     with runtime_context(ctx) if ctx else nullcontext():
         subject={'subject_id':'qa116' if options.mode=='qa' else 'sim116'} if ctx else SubInfo(cfg['subform_config']).collect()
         settings=TaskSettings.from_dict(cfg['task_config'])
         settings.add_subinfo(subject)
+        settings.run_mode=options.mode
+        settings.synthetic_fixture=ctx is not None
+        settings.block_seed=[int(settings.overall_seed)+i for i in range(settings.total_blocks)]
         if ctx:
             ctx.output_dir.mkdir(parents=True,exist_ok=True)
             settings.save_path=str(ctx.output_dir)
@@ -43,7 +49,7 @@ def run(options):
                 n_beats=n_beats,block_number=block_idx,main_blocks=settings.main_blocks)).wait_and_continue(keys=[settings.continue_key])
             record=SequenceRecord()
             block=BlockUnit(block_id=block_id,block_idx=block_idx,settings=settings,window=win,keyboard=kb,
-                seed=int(settings.overall_seed)+block_idx,n_trials=n_beats)
+                seed=settings.block_seed[block_idx],n_trials=n_beats)
             block.generate_conditions(func=build_beats,condition_labels=settings.conditions,
                 is_practice=practice,beat_period_s=float(settings.beat_period))
             trigger_runtime.send(settings.triggers['block_start'])

@@ -15,6 +15,8 @@ def run_trial(win,kb,settings,condition,stim_bank,trigger_runtime,record,block_i
         timeout_trigger=settings.triggers['missed_beat'])
     response=unit.get_state('response',None)
     data=dict(trial_id=trial_id,block_id=block_id,block_idx=block_idx,condition=condition.condition_id,
+        subject_id=settings.subject_id,run_mode=settings.run_mode,synthetic_fixture=settings.synthetic_fixture,
+        schedule_seed=settings.block_seed[block_idx],
         **record.record(int(response) if response is not None else None,
             float(unit.get_state('flip_time')),condition,float(unit.get_state('duration'))),
         timing_clock='psychopy_flip_monotonic',
